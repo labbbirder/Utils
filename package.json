@@ -1,0 +1,13 @@
+{
+  "name": "com.bbbirder.utils",
+  "displayName": "Utils",
+  "version": "0.1.0",
+  "hideInEditor": false,
+  "dependencies": {
+    "org.nuget.scriban": "6.2.0",
+    "org.nuget.system.runtime.compilerservices.unsafe": "6.1.2"
+  },
+  "scripts": {},
+  "author": "bbbirder <502100554@qq.com>",
+  "gitHead": "8856af7f13f652d12f057d26aa666a0b10b92d04"
+}
